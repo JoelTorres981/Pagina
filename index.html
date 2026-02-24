@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8">
+<title>Para mi querida Xiomi, mi cielito hermoso ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: linear-gradient(to bottom, #050d1f, #000000);
+    overflow: hidden;
+}
+
+.stars {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: transparent;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 2s infinite ease-in-out alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; transform: scale(1); }
+    to { opacity: 1; transform: scale(1.5); }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 60px auto;
+    background: rgba(0, 0, 0, 0.65);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255,255,255,0.2);
+    overflow-y: auto;
+    max-height: 85vh;
+}
+
+h1 {
+    text-align: center;
+    color: #ffd6f6;
+}
+
+h2 {
+    color: #ffc2ec;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.final {
+    margin-top: 35px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 20px;
+}
+
+.firma {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffd6f6;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+<h1>Para mi querida Xiomi, mi cielito hermoso ❤️</h1>
+
+<div class="section">
+<h2>🌙 Tu Hermosura</h2>
+<p>
+Eres tan hermosa que iluminas incluso mis días más oscuros.
+Tu sonrisa tiene la capacidad de calmar cualquier tormenta,
+y tus ojos brillan más que cualquier estrella en este cielo.
+Tu belleza no es solo física, es la forma en la que amas,
+en la que hablas y en la que haces que todo tenga sentido.
+</p>
+</div>
+
+<div class="section">
+<h2>✨ Lo que Eres</h2>
+<p>
+Eres dulzura y fuerza al mismo tiempo.
+Eres inspiración constante.
+Tienes un corazón enorme y una manera tan única de existir,
+que cada día me siento agradecido por tenerte en mi vida.
+</p>
+</div>
+
+<div class="section">
+<h2>💖 Lo que Significas para Mí</h2>
+<p>
+Eres mi motor, mi impulso y mi razón para querer superarme.
+Cada meta que persigo tiene tu nombre escondido,
+porque no quiero construir sueños solo…
+quiero construirlos contigo.
+</p>
+</div>
+
+<div class="final">
+<h2>🤍 Desde lo Más Profundo de Mi Corazón</h2>
+<p>
+Si en estos últimos meses sentiste que fui diferente
+o que mis actitudes cambiaron, quiero pedirte perdón.
+No fue falta de amor, jamás.
+</p>
+
+<p>
+He estado esforzándome más de lo que imaginas,
+intentando crecer, mejorar y trabajar duro
+para poder cumplir ese sueño tan grande que tú tienes.
+Todo lo que hago es pensando en tu felicidad.
+</p>
+
+<p>
+Te amo de verdad, profundamente y sin dudas.
+Si en algo fallé, perdóname.
+Solo estoy tratando de convertirme en el hombre
+que mereces y que esté a la altura de tus sueños.
+</p>
+
+<div class="firma">
+Con todo mi amor ❤️ <br>
+Sergio
+</div>
+</div>
+
+</div>
+
+<script>
+const starsContainer = document.getElementById('stars');
+for(let i = 0; i < 150; i++){
+    let star = document.createElement('div');
+    star.className = 'star';
+    star.style.top = Math.random() * 100 + '%';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.animationDuration = (Math.random() * 3 + 1) + 's';
+    starsContainer.appendChild(star);
+}
+</script>
+
+</body>
+</html>
